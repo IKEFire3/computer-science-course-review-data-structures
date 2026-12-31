@@ -1,0 +1,7 @@
+{
+  "_说明": "本地配置文件。首次打开网页会自动弹出 API 配置窗口；也可以手动用记事本填写下面的 api_key（必填）、base_url、model（必填）后保存并刷新页面。安装包内不包含任何真实 API Key。",
+  "api_key": "",
+  "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+  "model": "",
+  "port": 8765
+}

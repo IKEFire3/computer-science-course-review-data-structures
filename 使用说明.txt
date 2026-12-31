@@ -1,0 +1,28 @@
+AI答疑.exe 使用说明
+====================
+
+1. 双击「AI答疑.exe」即可启动本地服务并自动打开浏览器页面：
+   http://127.0.0.1:8765/
+
+2. 网页已打包进 exe，不需要再保留 HTML 文件，也不需要安装 Python。
+
+3. 「ai_config.json」必须和 exe 放在同一个文件夹里。
+   交付的安装包内不包含任何 API Key，ai_config.json 是空白模板。
+
+4. 首次打开：
+   如果本机还没有保存 API Key，网页会自动弹出「是否连接 AI 答疑 API？」窗口。
+   在窗口里填写 API Key（模型名称可留空，自动使用该 API 返回的模型名称），
+   点击「连接并保存」后，配置会保存到本机的 ai_config.json，以后打开自动使用。
+
+5. 如果首次点了「暂不配置 / ×」，或者以后需要更换 API Key、API 地址或模型：
+   用记事本打开同目录的 ai_config.json，手动填写：
+   - api_key：你的 API Key（必填）
+   - base_url：API 地址（默认 https://ark.cn-beijing.volces.com/api/v3）
+   - model：该 API 对应的模型名称或接入点 ID（必填）
+   保存后刷新网页（或重启 exe）即可生效。首次弹窗跳过后不会重复弹出，需要手动修改 json。
+
+6. 关闭网页约 8 秒后，exe 会自动退出；也可以在运行过程中直接关闭弹出的命令行窗口来停止服务。
+
+7. 如果 8765 端口被占用，可修改 ai_config.json 中的 port，再重新启动 exe。
+
+8. 请不要把包含 API Key 的 ai_config.json 发给别人。
